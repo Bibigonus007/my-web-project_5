@@ -1,0 +1,288 @@
+
+/* GENERAL SETTINGS */
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1e293b;
+    background-color: #f1f5f9;
+}
+
+/* TYPOGRAPHY */
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+h2 {
+    color: #1e40af;
+}
+
+h3 {
+    color: #1e40af;
+}
+
+/* HEADER */
+
+header {
+    background-color: #1e40af;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 1rem;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #1e3a8a;
+    padding: 1rem;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* BUTTONS */
+
+button {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.7rem 1.2rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #1d4ed8;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 70ch;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+section {
+    background-color: white;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0.75rem;
+    overflow-wrap: break-word;
+}
+
+section h2 {
+    border-bottom: 2px solid #1e40af;
+    padding-bottom: 0.5rem;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* LINKS AND FOCUS */
+
+a {
+    color: #1d4ed8;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: 3px;
+}
+
+/* DARK THEME */
+
+.dark-theme {
+    background-color: #111827;
+    color: #f9fafb;
+}
+
+.dark-theme header {
+    background-color: #172554;
+}
+
+.dark-theme nav {
+    background-color: #0f172a;
+}
+
+.dark-theme section {
+    background-color: #1f2937;
+    color: #f9fafb;
+}
+
+.dark-theme h2,
+.dark-theme h3 {
+    color: #93c5fd;
+}
+
+.dark-theme .project-card {
+    background-color: #334155;
+    border-color: #64748b;
+}
+
+.dark-theme a {
+    color: #8ab4f8;
+}
+
+.dark-theme button {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.dark-theme button:focus-visible,
+.dark-theme a:focus-visible {
+    outline-color: #ffffff;
+}
+
+/* MODAL */
+
+.modal {
+    display: none;
+}
+
+.modal.is-open {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 100;
+}
+
+.modal-content {
+    background: #ffffff;
+    color: #111827;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    width: min(90%, 28rem);
+}
+
+.modal-content h2 {
+    color: #1e40af;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.modal-content input {
+    padding: 0.7rem;
+    border: 1px solid #64748b;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+/* SKIP LINK */
+
+.skip-link {
+    position: absolute;
+    top: -5rem;
+    left: 1rem;
+    background: white;
+    color: #111827;
+    padding: 0.7rem;
+    z-index: 200;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (min-width: 768px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 500px) {
+    section {
+        padding: 1rem;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
