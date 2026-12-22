@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bohdan Moskalenko's personal portfolio">
+    <title>Bohdan Moskalenko | Interactive Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <div class="header-content">
+            <h1>Bohdan Moskalenko</h1>
+            <p>Informatics Student | Future IT Teacher</p>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+
+        <button id="theme-toggle" type="button">
+            Change Theme
+        </button>
+    </header>
+
+    <main id="main-content">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Bohdan Moskalenko.
+                I am a third-year student at Bohdan Khmelnytsky
+                National University of Cherkasy.
+                I study Secondary Education (Informatics).
+                I am interested in programming, educational
+                technologies and web development.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>Python programming</li>
+                <li>HTML and CSS</li>
+                <li>SQLite and databases</li>
+                <li>Telegram bot development</li>
+                <li>Educational technologies</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article class="project-card">
+                <h3>Educational Game</h3>
+                <p>Development of an educational game to support the learning process.</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Student Research</h3>
+                <p>Research on self-directed learning among ninth-grade students.</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Web Development</h3>
+                <p>Creating websites using HTML, CSS and JavaScript.</p>
+            </article>
+
+            <h3>Projects from JavaScript</h3>
+            <ul id="projects-list"></ul>
+        </section>
+
+        <section id="contacts">
+            <h2>Contacts</h2>
+
+            <p>
+                Email:
+                <a href="mailto:moskalenko.bohdan1624@vu.cdu.edu.ua">
+                    moskalenko.bohdan1624@vu.cdu.ua
+                </a>
+            </p>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/bibigonus007">
+                    github.com/bibigonus007
+                </a>
+            </p>
+
+            <p>Location: Cherkasy, Ukraine</p>
+
+            <button id="open-modal" type="button">
+                Contact Me
+            </button>
+        </section>
+
+    </main>
+
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content"
+             role="dialog"
+             aria-modal="true"
+             aria-labelledby="modal-title">
+
+            <button id="close-modal" type="button">
+                Close
+            </button>
+
+            <h2 id="modal-title">Contact Form</h2>
+
+            <form id="contact-form">
+                <label for="user-name">Your name</label>
+
+                <input
+                    type="text"
+                    id="user-name"
+                    name="user-name"
+                    placeholder="For example, Olena"
+                    required
+                >
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bohdan Moskalenko. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
